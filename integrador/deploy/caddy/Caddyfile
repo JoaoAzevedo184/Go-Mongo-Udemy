@@ -1,0 +1,6 @@
+# Troque seu-dominio.com pelo domínio real apontado para a VPS.
+# O Caddy obtém o certificado via Let's Encrypt automaticamente.
+seu-dominio.com {
+	encode gzip
+	reverse_proxy app:8080
+}

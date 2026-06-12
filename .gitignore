@@ -1,0 +1,24 @@
+# Go
+bin/
+*.exe
+*.test
+*.out
+vendor/
+
+# Node
+node_modules/
+dist/
+.env
+.env.local
+
+# Editores
+.idea/
+.vscode/
+*.swp
+
+# SO
+.DS_Store
+
+# Docker / dados
+mongo-data/
+caddy-data/
